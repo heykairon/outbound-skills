@@ -71,7 +71,8 @@ Put the obvious exclusions in the first search. Add the rest as soon as a wrong 
 
 ## 5. Locations
 
-- **Regions don't work.** "LATAM", "Europe" and "APAC" fail. Add one location per country. LATAM → Argentina, Brazil, Mexico, Colombia, Chile, Peru, Ecuador, Uruguay, Costa Rica, Panama.
+- **Regions work when you type LinkedIn's own name.** `Latin America`, `South America`, `Europe`, `EMEA`, `APAC`, `Middle East` and `Nordics` resolve, on people and on companies. `LATAM` and `Americas` find nothing. `Latin America` includes Mexico, Central America, the Caribbean and Brazil, not the US. `North America` includes Mexico. `European Union` leaves out the UK. `EMEA` includes Africa. For anything else (Central America, Iberia), name the countries.
+- **The person's country and the company's country are different filters.** Never copy one into the other. Selling to the company: put the countries on the company. Selling to the person, or to founders who often register their company abroad: put them on the person, and leave the company's location empty.
 - **Buenos Aires city has no LinkedIn location.** "Buenos Aires" is the province, and "CABA" resolves to Cabanatuan, in the Philippines. Use full postal codes (`C1425ECB`, not `1425`), many of them across the city, with no radius. A code that starts with C is the city. B is the province. The location a result shows can differ from the code that matched, so check a few.
 - **The company location filter is the headquarters only.** For "companies with an office in Bogotá", search people who live in Bogotá in jobs every office has (HR, admin), and keep their employers.
 
